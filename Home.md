@@ -12,3 +12,4 @@ and embedded C++.
 - [Arduino](Arduino): boards, examples and the desktop emulator
 - [Building and testing](Building-and-Testing): desktop build, tests and fuzzing
 - [Specification](https://github.com/pschatzmann/TinyJSON/blob/main/docs/Specification.md): design, decisions and history
+- [Class documentation (Doxygen)](https://pschatzmann.github.io/TinyJSON/classes.html): every class and struct
