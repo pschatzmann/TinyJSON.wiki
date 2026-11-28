@@ -10,8 +10,12 @@ Each registration names a path into the document:
 | `readings[].t`    | member `t` of every element of `readings`        |
 | `""`              | the root value                                   |
 
-Path syntax: object keys are separated by `.`; `[n]` is an exact index, `[]` any index.
-Keys containing `.`, `[`, `]` or a backslash cannot be addressed.
+Path syntax: object keys are separated by the path separator, `.` by default (see
+[Configuration](Configuration) to use another, such as `/`); `[n]` is an exact index, `[]` any index.
+The separator is set with `reader.setPathSeparator('/')` and read with `reader.pathSeparator()`.
+It can be changed between parses; a change is refused if a registered path would become invalid,
+and during a parse the call returns `InvalidState`.
+Keys containing the separator, `[`, `]` or a backslash cannot be addressed.
 
 ### Typed targets
 

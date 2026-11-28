@@ -1,4 +1,4 @@
-- **Path segments** cannot contain `.`, `[`, `]` or a backslash.
+- **Path segments** cannot contain the path separator (`.` by default), `[`, `]` or a backslash.
 - **Typed targets** cover only the types listed in [Reader](Reader). Other types need a handler.
 - **One target or handler per path.** Registering a second one on the same path fails with `InvalidState`.
 - **One document per parse.** A parse ends where its top-level value ends; more data is
